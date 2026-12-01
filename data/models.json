@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T15:00:54.885Z",
+  "updated_at": "2026-12-01T22:20:42.485Z",
   "total_free_models": 13,
   "scoring": {
     "code": "scoring/score.js",
@@ -63,7 +63,7 @@
       },
       "hf": {
         "paramsB": 31.3,
-        "downloads": 4919819,
+        "downloads": 4978133,
         "pipelineTag": "image-text-to-text"
       },
       "served_by": [
@@ -119,7 +119,7 @@
       },
       "hf": {
         "paramsB": 25.8,
-        "downloads": 4135807,
+        "downloads": 4080439,
         "pipelineTag": "image-text-to-text"
       },
       "served_by": [
@@ -152,8 +152,8 @@
       "created": 1794333533,
       "kind": "chat",
       "rank": 3,
-      "score": 38.4,
-      "quality": 35.5,
+      "score": 38.6,
+      "quality": 35.7,
       "basis": "prior",
       "notes": [
         "unmeasured: prior from size and adoption"
@@ -163,7 +163,7 @@
       "arena": null,
       "hf": {
         "paramsB": 299.6,
-        "downloads": 5959,
+        "downloads": 7295,
         "pipelineTag": "text-generation"
       },
       "served_by": [
@@ -173,7 +173,7 @@
       "retention": null,
       "health": "ok",
       "answering_now": false,
-      "zo_score": 38,
+      "zo_score": 39,
       "zo_rank": 3
     },
     {
@@ -214,7 +214,7 @@
       "arena": null,
       "hf": {
         "paramsB": 33,
-        "downloads": 83167,
+        "downloads": 90178,
         "pipelineTag": "any-to-any"
       },
       "served_by": [
@@ -247,7 +247,7 @@
       "created": 1792622765,
       "kind": "chat",
       "rank": 5,
-      "score": 22,
+      "score": 21.9,
       "quality": 24.6,
       "basis": "prior",
       "notes": [
@@ -259,7 +259,7 @@
       "arena": null,
       "hf": {
         "paramsB": 39.8,
-        "downloads": 50904,
+        "downloads": 48635,
         "pipelineTag": "text-generation"
       },
       "served_by": [
@@ -309,7 +309,7 @@
       "arena": null,
       "hf": {
         "paramsB": 124.5,
-        "downloads": 75706,
+        "downloads": 75422,
         "pipelineTag": "image-text-to-text"
       },
       "served_by": [
@@ -357,7 +357,7 @@
       "arena": null,
       "hf": {
         "paramsB": 560.5,
-        "downloads": 555849,
+        "downloads": 564761,
         "pipelineTag": "text-generation"
       },
       "served_by": [
@@ -371,27 +371,26 @@
       "zo_rank": 7
     },
     {
-      "id": "particle-ai/particle-1:free",
-      "name": "Particle AI: Particle-1 (free)",
-      "provider": "Particle ai",
-      "context_window": 1048576,
-      "max_output": 943718,
+      "id": "scaledown/toolcall:free",
+      "name": "ScaleDown: Toolcall (free)",
+      "provider": "Scaledown",
+      "context_window": 1000000,
+      "max_output": 900000,
       "modalities": [
-        "text",
-        "image"
+        "text"
       ],
       "output_modalities": [
         "text"
       ],
       "supports_tools": true,
-      "supports_structured_outputs": true,
+      "supports_structured_outputs": false,
       "rate_limit": "20 RPM · 50 RPD",
       "expires": null,
-      "source": "https://openrouter.ai/particle-ai/particle-1:free",
-      "created": 1793207893,
+      "source": "https://openrouter.ai/scaledown/toolcall:free",
+      "created": 1796133865,
       "kind": "chat",
       "rank": 8,
-      "score": 13,
+      "score": 12.6,
       "quality": 12,
       "basis": "prior",
       "notes": [
@@ -402,11 +401,11 @@
       "arena": null,
       "hf": null,
       "served_by": [
-        "Particle AI"
+        "ScaleDown"
       ],
       "data_use": null,
       "retention": null,
-      "health": "ok",
+      "health": null,
       "answering_now": false,
       "zo_score": 13,
       "zo_rank": 8
@@ -446,7 +445,7 @@
       "arena": null,
       "hf": {
         "paramsB": 31.6,
-        "downloads": 266777,
+        "downloads": 267075,
         "pipelineTag": "text-generation"
       },
       "served_by": [
@@ -495,7 +494,7 @@
       "arena": null,
       "hf": {
         "paramsB": 1.7,
-        "downloads": 135317,
+        "downloads": 134697,
         "pipelineTag": "text-generation"
       },
       "served_by": [

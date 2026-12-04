@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-03T03:31:36.145Z",
-  "total_free_models": 14,
+  "updated_at": "2026-12-04T05:01:24.825Z",
+  "total_free_models": 15,
   "scoring": {
     "code": "scoring/score.js",
     "benchmark_maxima": {
@@ -63,7 +63,7 @@
       },
       "hf": {
         "paramsB": 31.3,
-        "downloads": 5032046,
+        "downloads": 5096160,
         "pipelineTag": "image-text-to-text"
       },
       "served_by": [
@@ -71,7 +71,7 @@
       ],
       "data_use": "no-training",
       "retention": 55,
-      "health": "sick",
+      "health": "ok",
       "answering_now": false,
       "zo_score": 42,
       "zo_rank": 1
@@ -119,7 +119,7 @@
       },
       "hf": {
         "paramsB": 25.8,
-        "downloads": 4047363,
+        "downloads": 4009658,
         "pipelineTag": "image-text-to-text"
       },
       "served_by": [
@@ -127,8 +127,8 @@
       ],
       "data_use": "no-training",
       "retention": 55,
-      "health": "sick",
-      "answering_now": false,
+      "health": "ok",
+      "answering_now": true,
       "zo_score": 41,
       "zo_rank": 2
     },
@@ -152,8 +152,8 @@
       "created": 1794333533,
       "kind": "chat",
       "rank": 3,
-      "score": 38.7,
-      "quality": 35.7,
+      "score": 38.8,
+      "quality": 35.8,
       "basis": "prior",
       "notes": [
         "unmeasured: prior from size and adoption"
@@ -163,7 +163,7 @@
       "arena": null,
       "hf": {
         "paramsB": 299.6,
-        "downloads": 8605,
+        "downloads": 10418,
         "pipelineTag": "text-generation"
       },
       "served_by": [
@@ -172,7 +172,7 @@
       "data_use": null,
       "retention": null,
       "health": "ok",
-      "answering_now": true,
+      "answering_now": false,
       "zo_score": 39,
       "zo_rank": 3
     },
@@ -214,7 +214,7 @@
       "arena": null,
       "hf": {
         "paramsB": 33,
-        "downloads": 96490,
+        "downloads": 96539,
         "pipelineTag": "any-to-any"
       },
       "served_by": [
@@ -264,7 +264,7 @@
       "arena": null,
       "hf": {
         "paramsB": 124.5,
-        "downloads": 81738,
+        "downloads": 81820,
         "pipelineTag": "image-text-to-text"
       },
       "served_by": [
@@ -309,7 +309,7 @@
       "arena": null,
       "hf": {
         "paramsB": 39.8,
-        "downloads": 0,
+        "downloads": 693,
         "pipelineTag": "text-generation"
       },
       "served_by": [
@@ -317,7 +317,7 @@
       ],
       "data_use": "no-training",
       "retention": "unknown",
-      "health": null,
+      "health": "ok",
       "answering_now": false,
       "zo_score": 20,
       "zo_rank": 6
@@ -357,7 +357,7 @@
       "arena": null,
       "hf": {
         "paramsB": 560.5,
-        "downloads": 550493,
+        "downloads": 537947,
         "pipelineTag": "text-generation"
       },
       "served_by": [
@@ -369,6 +369,47 @@
       "answering_now": false,
       "zo_score": 17,
       "zo_rank": 7
+    },
+    {
+      "id": "particle-ai/particle-1:free",
+      "name": "Particle AI: Particle-1 (free)",
+      "provider": "Particle ai",
+      "context_window": 1048576,
+      "max_output": 943718,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "supports_tools": true,
+      "supports_structured_outputs": true,
+      "rate_limit": "20 RPM · 50 RPD",
+      "expires": null,
+      "source": "https://openrouter.ai/particle-ai/particle-1:free",
+      "created": 1793207893,
+      "kind": "chat",
+      "rank": 8,
+      "score": 13,
+      "quality": 12,
+      "basis": "prior",
+      "notes": [
+        "unmeasured: prior from size and adoption"
+      ],
+      "excluded": null,
+      "benchmarks": null,
+      "arena": null,
+      "hf": null,
+      "served_by": [
+        "Particle AI"
+      ],
+      "data_use": null,
+      "retention": null,
+      "health": null,
+      "answering_now": false,
+      "zo_score": 13,
+      "zo_rank": 8
     },
     {
       "id": "scaledown/toolcall:free",
@@ -389,7 +430,7 @@
       "source": "https://openrouter.ai/scaledown/toolcall:free",
       "created": 1796133865,
       "kind": "chat",
-      "rank": 8,
+      "rank": 9,
       "score": 12.6,
       "quality": 12,
       "basis": "prior",
@@ -405,10 +446,10 @@
       ],
       "data_use": null,
       "retention": null,
-      "health": null,
+      "health": "ok",
       "answering_now": false,
       "zo_score": 13,
-      "zo_rank": 8
+      "zo_rank": 9
     },
     {
       "id": "~recursive/flint-latest:free",
@@ -429,7 +470,7 @@
       "source": "https://openrouter.ai/~recursive/flint-latest:free",
       "created": 1796252847,
       "kind": "chat",
-      "rank": 9,
+      "rank": 10,
       "score": 10.7,
       "quality": 12,
       "basis": "prior",
@@ -444,10 +485,10 @@
       "served_by": null,
       "data_use": null,
       "retention": null,
-      "health": null,
+      "health": "ok",
       "answering_now": false,
       "zo_score": 11,
-      "zo_rank": 9
+      "zo_rank": 10
     },
     {
       "id": "nvidia/nemotron-3.5-lightning:free",
@@ -468,7 +509,7 @@
       "source": "https://openrouter.ai/nvidia/nemotron-3.5-lightning:free",
       "created": 1786452751,
       "kind": "chat",
-      "rank": 10,
+      "rank": 11,
       "score": 8.4,
       "quality": 8,
       "basis": "benchmarks",
@@ -484,7 +525,7 @@
       "arena": null,
       "hf": {
         "paramsB": 31.6,
-        "downloads": 263791,
+        "downloads": 265844,
         "pipelineTag": "text-generation"
       },
       "served_by": [
@@ -495,7 +536,7 @@
       "health": null,
       "answering_now": false,
       "zo_score": 8,
-      "zo_rank": 10
+      "zo_rank": 11
     },
     {
       "id": "liquid/lfm-3-1.7b:free",
@@ -516,7 +557,7 @@
       "source": "https://openrouter.ai/liquid/lfm-3-1.7b:free",
       "created": 1794009477,
       "kind": "chat",
-      "rank": 11,
+      "rank": 12,
       "score": 7.4,
       "quality": 8,
       "basis": "benchmarks",
@@ -533,7 +574,7 @@
       "arena": null,
       "hf": {
         "paramsB": 1.7,
-        "downloads": 132805,
+        "downloads": 132564,
         "pipelineTag": "text-generation"
       },
       "served_by": [
@@ -544,7 +585,7 @@
       "health": null,
       "answering_now": false,
       "zo_score": 7,
-      "zo_rank": 11
+      "zo_rank": 12
     },
     {
       "id": "google/lyria-3-pro-preview",

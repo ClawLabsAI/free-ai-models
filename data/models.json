@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T14:51:21.928Z",
+  "updated_at": "2026-12-08T15:15:39.422Z",
   "total_free_models": 15,
   "scoring": {
     "code": "scoring/score.js",
@@ -63,7 +63,7 @@
       },
       "hf": {
         "paramsB": 31.3,
-        "downloads": 5229720,
+        "downloads": 5217082,
         "pipelineTag": "image-text-to-text"
       },
       "served_by": [
@@ -119,7 +119,7 @@
       },
       "hf": {
         "paramsB": 25.8,
-        "downloads": 3744678,
+        "downloads": 3665976,
         "pipelineTag": "image-text-to-text"
       },
       "served_by": [
@@ -155,7 +155,7 @@
       "created": 1777393095,
       "kind": "chat",
       "rank": 3,
-      "score": 24.9,
+      "score": 25,
       "quality": 23.8,
       "basis": "prior",
       "notes": [
@@ -170,7 +170,7 @@
       "arena": null,
       "hf": {
         "paramsB": 33,
-        "downloads": 81222,
+        "downloads": 87701,
         "pipelineTag": "any-to-any"
       },
       "served_by": [
@@ -203,8 +203,8 @@
       "created": 1796248465,
       "kind": "chat",
       "rank": 4,
-      "score": 20.6,
-      "quality": 23.1,
+      "score": 20.7,
+      "quality": 23.2,
       "basis": "prior",
       "notes": [
         "unmeasured: prior from size and adoption",
@@ -215,7 +215,7 @@
       "arena": null,
       "hf": {
         "paramsB": 39.8,
-        "downloads": 3290,
+        "downloads": 3856,
         "pipelineTag": "text-generation"
       },
       "served_by": [
@@ -224,7 +224,7 @@
       "data_use": "no-training",
       "retention": "unknown",
       "health": "ok",
-      "answering_now": true,
+      "answering_now": false,
       "zo_score": 21,
       "zo_rank": 4
     },
@@ -265,7 +265,7 @@
       "arena": null,
       "hf": {
         "paramsB": 124.5,
-        "downloads": 90819,
+        "downloads": 93145,
         "pipelineTag": "image-text-to-text"
       },
       "served_by": [
@@ -313,7 +313,7 @@
       "arena": null,
       "hf": {
         "paramsB": 560.5,
-        "downloads": 495221,
+        "downloads": 484587,
         "pipelineTag": "text-generation"
       },
       "served_by": [
@@ -362,7 +362,7 @@
       ],
       "data_use": null,
       "retention": null,
-      "health": null,
+      "health": "ok",
       "answering_now": false,
       "zo_score": 13,
       "zo_rank": 7
@@ -402,55 +402,10 @@
       ],
       "data_use": null,
       "retention": null,
-      "health": "sick",
+      "health": "ok",
       "answering_now": false,
       "zo_score": 13,
       "zo_rank": 8
-    },
-    {
-      "id": "stealth/tinsel-alpha",
-      "name": "Tinsel Alpha",
-      "provider": "Stealth",
-      "context_window": 1048576,
-      "max_output": 943718,
-      "modalities": [
-        "text",
-        "image",
-        "video",
-        "file",
-        "audio"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "supports_tools": true,
-      "supports_structured_outputs": true,
-      "rate_limit": "20 RPM · 50 RPD",
-      "expires": null,
-      "source": "https://openrouter.ai/stealth/tinsel-alpha",
-      "created": 1796352012,
-      "kind": "chat",
-      "rank": 9,
-      "score": 11,
-      "quality": 12,
-      "basis": "prior",
-      "notes": [
-        "unmeasured: prior from size and adoption",
-        "always reasons (slow first token)"
-      ],
-      "excluded": null,
-      "benchmarks": null,
-      "arena": null,
-      "hf": null,
-      "served_by": [
-        "Stealth"
-      ],
-      "data_use": null,
-      "retention": null,
-      "health": null,
-      "answering_now": false,
-      "zo_score": 11,
-      "zo_rank": 9
     },
     {
       "id": "~recursive/flint-latest:free",
@@ -471,7 +426,7 @@
       "source": "https://openrouter.ai/~recursive/flint-latest:free",
       "created": 1796252847,
       "kind": "chat",
-      "rank": 10,
+      "rank": 9,
       "score": 10.7,
       "quality": 12,
       "basis": "prior",
@@ -489,7 +444,7 @@
       "health": "ok",
       "answering_now": false,
       "zo_score": 11,
-      "zo_rank": 10
+      "zo_rank": 9
     },
     {
       "id": "nvidia/nemotron-3.5-lightning:free",
@@ -510,7 +465,7 @@
       "source": "https://openrouter.ai/nvidia/nemotron-3.5-lightning:free",
       "created": 1786452751,
       "kind": "chat",
-      "rank": 11,
+      "rank": 10,
       "score": 8.4,
       "quality": 8,
       "basis": "benchmarks",
@@ -526,7 +481,7 @@
       "arena": null,
       "hf": {
         "paramsB": 31.6,
-        "downloads": 240487,
+        "downloads": 231583,
         "pipelineTag": "text-generation"
       },
       "served_by": [
@@ -537,7 +492,7 @@
       "health": null,
       "answering_now": false,
       "zo_score": 8,
-      "zo_rank": 11
+      "zo_rank": 10
     },
     {
       "id": "liquid/lfm-3-1.7b:free",
@@ -558,7 +513,7 @@
       "source": "https://openrouter.ai/liquid/lfm-3-1.7b:free",
       "created": 1794009477,
       "kind": "chat",
-      "rank": 12,
+      "rank": 11,
       "score": 7.4,
       "quality": 8,
       "basis": "benchmarks",
@@ -575,7 +530,7 @@
       "arena": null,
       "hf": {
         "paramsB": 1.7,
-        "downloads": 149974,
+        "downloads": 148857,
         "pipelineTag": "text-generation"
       },
       "served_by": [
@@ -586,7 +541,53 @@
       "health": null,
       "answering_now": false,
       "zo_score": 7,
-      "zo_rank": 12
+      "zo_rank": 11
+    },
+    {
+      "id": "stealth/tinsel-alpha",
+      "name": "Tinsel Alpha",
+      "provider": "Stealth",
+      "context_window": 1048576,
+      "max_output": 943718,
+      "modalities": [
+        "text",
+        "image",
+        "video",
+        "file",
+        "audio"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "supports_tools": true,
+      "supports_structured_outputs": true,
+      "rate_limit": "20 RPM · 50 RPD",
+      "expires": "2026-12-08",
+      "source": "https://openrouter.ai/stealth/tinsel-alpha",
+      "created": 1796352012,
+      "kind": "chat",
+      "rank": null,
+      "score": null,
+      "quality": null,
+      "basis": null,
+      "notes": [
+        "unmeasured: prior from size and adoption",
+        "always reasons (slow first token)",
+        "expires in 0d"
+      ],
+      "excluded": "expired",
+      "benchmarks": null,
+      "arena": null,
+      "hf": null,
+      "served_by": [
+        "Stealth"
+      ],
+      "data_use": null,
+      "retention": null,
+      "health": null,
+      "answering_now": false,
+      "zo_score": null,
+      "zo_rank": null
     },
     {
       "id": "google/lyria-3-pro-preview",

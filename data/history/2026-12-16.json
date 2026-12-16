@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T00:06:01.152Z",
+  "updated_at": "2026-12-16T15:10:07.897Z",
   "total_free_models": 17,
   "scoring": {
     "code": "scoring/score.js",
@@ -57,13 +57,13 @@
       "arena": {
         "overall": 1443,
         "coding": 1459,
-        "instruction_following": 1434,
-        "spanish": 1444,
-        "votes": 6118
+        "instruction_following": 1433,
+        "spanish": 1445,
+        "votes": 6102
       },
       "hf": {
         "paramsB": 31.3,
-        "downloads": 5090216,
+        "downloads": 5065676,
         "pipelineTag": "image-text-to-text"
       },
       "served_by": [
@@ -71,8 +71,8 @@
       ],
       "data_use": "no-training",
       "retention": 55,
-      "health": "ok",
-      "answering_now": true,
+      "health": "sick",
+      "answering_now": false,
       "zo_score": 42,
       "zo_rank": 1
     },
@@ -98,8 +98,8 @@
       "created": 1775227989,
       "kind": "chat",
       "rank": 2,
-      "score": 40.6,
-      "quality": 38.7,
+      "score": 40.7,
+      "quality": 38.8,
       "basis": "benchmarks+arena",
       "notes": [
         "benchmarks 1/3 (rest imputed)"
@@ -111,15 +111,15 @@
         "agentic": null
       },
       "arena": {
-        "overall": 1434,
+        "overall": 1435,
         "coding": 1447,
         "instruction_following": 1421,
-        "spanish": 1418,
-        "votes": 6060
+        "spanish": 1420,
+        "votes": 6055
       },
       "hf": {
         "paramsB": 25.8,
-        "downloads": 3165307,
+        "downloads": 3100319,
         "pipelineTag": "image-text-to-text"
       },
       "served_by": [
@@ -127,7 +127,7 @@
       ],
       "data_use": "no-training",
       "retention": 55,
-      "health": "sick",
+      "health": "ok",
       "answering_now": false,
       "zo_score": 41,
       "zo_rank": 2
@@ -168,7 +168,7 @@
       "arena": null,
       "hf": {
         "paramsB": 753.3,
-        "downloads": 615351,
+        "downloads": 632293,
         "pipelineTag": "text-generation"
       },
       "served_by": [
@@ -219,7 +219,7 @@
       "arena": null,
       "hf": {
         "paramsB": 33,
-        "downloads": 103466,
+        "downloads": 104948,
         "pipelineTag": "any-to-any"
       },
       "served_by": [
@@ -252,7 +252,7 @@
       "created": 1796248465,
       "kind": "chat",
       "rank": 5,
-      "score": 21,
+      "score": 21.1,
       "quality": 23.6,
       "basis": "prior",
       "notes": [
@@ -264,7 +264,7 @@
       "arena": null,
       "hf": {
         "paramsB": 39.8,
-        "downloads": 7430,
+        "downloads": 7808,
         "pipelineTag": "text-generation"
       },
       "served_by": [
@@ -314,7 +314,7 @@
       "arena": null,
       "hf": {
         "paramsB": 124.5,
-        "downloads": 92824,
+        "downloads": 92862,
         "pipelineTag": "image-text-to-text"
       },
       "served_by": [
@@ -362,7 +362,7 @@
       "arena": null,
       "hf": {
         "paramsB": 560.5,
-        "downloads": 356621,
+        "downloads": 350695,
         "pipelineTag": "text-generation"
       },
       "served_by": [
@@ -456,52 +456,6 @@
       "zo_rank": 9
     },
     {
-      "id": "meta/muse-ember-1.1:free",
-      "name": "Meta: Muse Ember 1.1 (free)",
-      "provider": "Meta",
-      "context_window": 1048576,
-      "max_output": 524288,
-      "modalities": [
-        "text",
-        "image",
-        "video",
-        "file",
-        "audio"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "supports_tools": true,
-      "supports_structured_outputs": true,
-      "rate_limit": "20 RPM · 50 RPD",
-      "expires": null,
-      "source": "https://openrouter.ai/meta/muse-ember-1.1:free",
-      "created": 1796741635,
-      "kind": "chat",
-      "rank": 10,
-      "score": 11,
-      "quality": 12,
-      "basis": "prior",
-      "notes": [
-        "unmeasured: prior from size and adoption",
-        "always reasons (slow first token)"
-      ],
-      "excluded": null,
-      "benchmarks": null,
-      "arena": null,
-      "hf": null,
-      "served_by": [
-        "Google",
-        "Meta"
-      ],
-      "data_use": null,
-      "retention": null,
-      "health": null,
-      "answering_now": false,
-      "zo_score": 11,
-      "zo_rank": 10
-    },
-    {
       "id": "~z-ai/glm-latest:free",
       "name": "Z.ai: GLM Latest (free)",
       "provider": "~z ai",
@@ -520,7 +474,7 @@
       "source": "https://openrouter.ai/~z-ai/glm-latest:free",
       "created": 1787151053,
       "kind": "chat",
-      "rank": 11,
+      "rank": 10,
       "score": 11,
       "quality": 12,
       "basis": "prior",
@@ -538,7 +492,7 @@
       "health": null,
       "answering_now": false,
       "zo_score": 11,
-      "zo_rank": 11
+      "zo_rank": 10
     },
     {
       "id": "~recursive/flint-latest:free",
@@ -559,7 +513,7 @@
       "source": "https://openrouter.ai/~recursive/flint-latest:free",
       "created": 1796252847,
       "kind": "chat",
-      "rank": 12,
+      "rank": 11,
       "score": 10.7,
       "quality": 12,
       "basis": "prior",
@@ -574,10 +528,10 @@
       "served_by": null,
       "data_use": null,
       "retention": null,
-      "health": "ok",
+      "health": "sick",
       "answering_now": false,
       "zo_score": 11,
-      "zo_rank": 12
+      "zo_rank": 11
     },
     {
       "id": "nvidia/nemotron-3.5-lightning:free",
@@ -598,7 +552,7 @@
       "source": "https://openrouter.ai/nvidia/nemotron-3.5-lightning:free",
       "created": 1786452751,
       "kind": "chat",
-      "rank": 13,
+      "rank": 12,
       "score": 8.4,
       "quality": 8,
       "basis": "benchmarks",
@@ -614,7 +568,7 @@
       "arena": null,
       "hf": {
         "paramsB": 31.6,
-        "downloads": 169398,
+        "downloads": 163506,
         "pipelineTag": "text-generation"
       },
       "served_by": [
@@ -625,7 +579,7 @@
       "health": null,
       "answering_now": false,
       "zo_score": 8,
-      "zo_rank": 13
+      "zo_rank": 12
     },
     {
       "id": "liquid/lfm-3-1.7b:free",
@@ -646,7 +600,7 @@
       "source": "https://openrouter.ai/liquid/lfm-3-1.7b:free",
       "created": 1794009477,
       "kind": "chat",
-      "rank": 14,
+      "rank": 13,
       "score": 7.4,
       "quality": 8,
       "basis": "benchmarks",
@@ -663,7 +617,7 @@
       "arena": null,
       "hf": {
         "paramsB": 1.7,
-        "downloads": 155397,
+        "downloads": 155697,
         "pipelineTag": "text-generation"
       },
       "served_by": [
@@ -674,7 +628,50 @@
       "health": null,
       "answering_now": false,
       "zo_score": 7,
-      "zo_rank": 14
+      "zo_rank": 13
+    },
+    {
+      "id": "google/lyria-4",
+      "name": "Google: Lyria 4",
+      "provider": "Google",
+      "context_window": 1048576,
+      "max_output": 65536,
+      "modalities": [
+        "text",
+        "audio"
+      ],
+      "output_modalities": [
+        "text",
+        "audio"
+      ],
+      "supports_tools": false,
+      "supports_structured_outputs": false,
+      "rate_limit": "20 RPM · 50 RPD",
+      "expires": null,
+      "source": "https://openrouter.ai/google/lyria-4",
+      "created": 1797376078,
+      "kind": "other",
+      "rank": null,
+      "score": null,
+      "quality": null,
+      "basis": null,
+      "notes": [
+        "unmeasured: prior from size and adoption",
+        "no tool calling"
+      ],
+      "excluded": "does not answer in text only",
+      "benchmarks": null,
+      "arena": null,
+      "hf": null,
+      "served_by": [
+        "Google AI Studio"
+      ],
+      "data_use": "no-training",
+      "retention": 55,
+      "health": null,
+      "answering_now": false,
+      "zo_score": null,
+      "zo_rank": null
     },
     {
       "id": "google/lyria-3-pro-preview",

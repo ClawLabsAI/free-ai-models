@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T15:10:07.897Z",
+  "updated_at": "2026-12-17T10:50:12.230Z",
   "total_free_models": 17,
   "scoring": {
     "code": "scoring/score.js",
@@ -71,7 +71,7 @@
       ],
       "data_use": "no-training",
       "retention": 55,
-      "health": "sick",
+      "health": "ok",
       "answering_now": false,
       "zo_score": 42,
       "zo_rank": 1
@@ -450,7 +450,7 @@
       ],
       "data_use": null,
       "retention": null,
-      "health": "sick",
+      "health": "ok",
       "answering_now": false,
       "zo_score": 13,
       "zo_rank": 9
@@ -528,7 +528,7 @@
       "served_by": null,
       "data_use": null,
       "retention": null,
-      "health": "sick",
+      "health": "ok",
       "answering_now": false,
       "zo_score": 11,
       "zo_rank": 11

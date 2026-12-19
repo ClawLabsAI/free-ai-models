@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-18T10:24:14.325Z",
-  "total_free_models": 17,
+  "updated_at": "2026-12-19T09:54:26.534Z",
+  "total_free_models": 18,
   "scoring": {
     "code": "scoring/score.js",
     "benchmark_maxima": {
-      "intelligence": 65,
+      "intelligence": 62,
       "coding": 1,
       "agentic": 1
     },
@@ -42,24 +42,22 @@
       "created": 1775148486,
       "kind": "chat",
       "rank": 1,
-      "score": 42.3,
-      "quality": 40.3,
-      "basis": "benchmarks+arena",
-      "notes": [
-        "benchmarks 1/3 (rest imputed)"
-      ],
+      "score": 79.6,
+      "quality": 75.8,
+      "basis": "arena",
+      "notes": [],
       "excluded": null,
       "benchmarks": {
-        "intelligence": 4,
+        "intelligence": null,
         "coding": null,
         "agentic": null
       },
       "arena": {
         "overall": 1443,
         "coding": 1459,
-        "instruction_following": 1433,
-        "spanish": 1445,
-        "votes": 6102
+        "instruction_following": 1434,
+        "spanish": 1443,
+        "votes": 6094
       },
       "hf": {
         "paramsB": 31.3,
@@ -73,7 +71,7 @@
       "retention": 55,
       "health": "ok",
       "answering_now": false,
-      "zo_score": 42,
+      "zo_score": 80,
       "zo_rank": 1
     },
     {
@@ -98,24 +96,22 @@
       "created": 1775227989,
       "kind": "chat",
       "rank": 2,
-      "score": 40.7,
-      "quality": 38.8,
-      "basis": "benchmarks+arena",
-      "notes": [
-        "benchmarks 1/3 (rest imputed)"
-      ],
+      "score": 76.5,
+      "quality": 72.8,
+      "basis": "arena",
+      "notes": [],
       "excluded": null,
       "benchmarks": {
-        "intelligence": 4,
+        "intelligence": null,
         "coding": null,
         "agentic": null
       },
       "arena": {
         "overall": 1435,
-        "coding": 1447,
+        "coding": 1448,
         "instruction_following": 1421,
-        "spanish": 1420,
-        "votes": 6055
+        "spanish": 1418,
+        "votes": 6047
       },
       "hf": {
         "paramsB": 25.8,
@@ -129,8 +125,56 @@
       "retention": 55,
       "health": "ok",
       "answering_now": true,
-      "zo_score": 41,
+      "zo_score": 77,
       "zo_rank": 2
+    },
+    {
+      "id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "name": "NVIDIA: Nemotron 3 Ultra (free)",
+      "provider": "Nvidia",
+      "context_window": 1000000,
+      "max_output": 65536,
+      "modalities": [
+        "text"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "supports_tools": true,
+      "supports_structured_outputs": false,
+      "rate_limit": "20 RPM · 50 RPD",
+      "expires": null,
+      "source": "https://openrouter.ai/nvidia/nemotron-3-ultra-550b-a55b:free",
+      "created": 1780551208,
+      "kind": "chat",
+      "rank": 3,
+      "score": 43.6,
+      "quality": 41.5,
+      "basis": "prior",
+      "notes": [
+        "unmeasured: prior from size and adoption"
+      ],
+      "excluded": null,
+      "benchmarks": {
+        "intelligence": null,
+        "coding": null,
+        "agentic": null
+      },
+      "arena": null,
+      "hf": {
+        "paramsB": 560.5,
+        "downloads": 319549,
+        "pipelineTag": "text-generation"
+      },
+      "served_by": [
+        "Nvidia"
+      ],
+      "data_use": "may-train",
+      "retention": "unknown",
+      "health": null,
+      "answering_now": false,
+      "zo_score": 44,
+      "zo_rank": 3
     },
     {
       "id": "z-ai/glm-5.3:free",
@@ -151,24 +195,24 @@
       "source": "https://openrouter.ai/z-ai/glm-5.3:free",
       "created": 1787086655,
       "kind": "chat",
-      "rank": 3,
-      "score": 39.3,
-      "quality": 42.8,
-      "basis": "benchmarks",
+      "rank": 4,
+      "score": 40.1,
+      "quality": 43.7,
+      "basis": "prior",
       "notes": [
-        "benchmarks 1/3 (rest imputed)",
+        "unmeasured: prior from size and adoption",
         "always reasons (slow first token)"
       ],
       "excluded": null,
       "benchmarks": {
-        "intelligence": 32,
+        "intelligence": null,
         "coding": null,
         "agentic": null
       },
       "arena": null,
       "hf": {
         "paramsB": 753.3,
-        "downloads": 641460,
+        "downloads": 647679,
         "pipelineTag": "text-generation"
       },
       "served_by": [
@@ -178,8 +222,53 @@
       "retention": null,
       "health": null,
       "answering_now": false,
-      "zo_score": 39,
-      "zo_rank": 3
+      "zo_score": 40,
+      "zo_rank": 4
+    },
+    {
+      "id": "prime-intellect/intellect-4:free",
+      "name": "Prime Intellect: INTELLECT-4 (free)",
+      "provider": "Prime intellect",
+      "context_window": 1048576,
+      "max_output": 131072,
+      "modalities": [
+        "text"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "supports_tools": true,
+      "supports_structured_outputs": true,
+      "rate_limit": "20 RPM · 50 RPD",
+      "expires": null,
+      "source": "https://openrouter.ai/prime-intellect/intellect-4:free",
+      "created": 1797646072,
+      "kind": "chat",
+      "rank": 5,
+      "score": 31.5,
+      "quality": 34.3,
+      "basis": "prior",
+      "notes": [
+        "unmeasured: prior from size and adoption",
+        "always reasons (slow first token)"
+      ],
+      "excluded": null,
+      "benchmarks": null,
+      "arena": null,
+      "hf": {
+        "paramsB": 284.3,
+        "downloads": 2,
+        "pipelineTag": "text-generation"
+      },
+      "served_by": [
+        "PrimeIntellect"
+      ],
+      "data_use": null,
+      "retention": null,
+      "health": null,
+      "answering_now": false,
+      "zo_score": 32,
+      "zo_rank": 5
     },
     {
       "id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
@@ -203,7 +292,7 @@
       "source": "https://openrouter.ai/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
       "created": 1777393095,
       "kind": "chat",
-      "rank": 4,
+      "rank": 6,
       "score": 25.1,
       "quality": 23.9,
       "basis": "prior",
@@ -230,7 +319,55 @@
       "health": null,
       "answering_now": false,
       "zo_score": 25,
-      "zo_rank": 4
+      "zo_rank": 6
+    },
+    {
+      "id": "nvidia/nemotron-3.5-lightning:free",
+      "name": "NVIDIA: Nemotron 3.5 Lightning (free)",
+      "provider": "Nvidia",
+      "context_window": 1000000,
+      "max_output": 65536,
+      "modalities": [
+        "text"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "supports_tools": true,
+      "supports_structured_outputs": false,
+      "rate_limit": "20 RPM · 50 RPD",
+      "expires": null,
+      "source": "https://openrouter.ai/nvidia/nemotron-3.5-lightning:free",
+      "created": 1786452751,
+      "kind": "chat",
+      "rank": 7,
+      "score": 25,
+      "quality": 23.8,
+      "basis": "prior",
+      "notes": [
+        "unmeasured: prior from size and adoption"
+      ],
+      "excluded": null,
+      "benchmarks": {
+        "intelligence": null,
+        "coding": null,
+        "agentic": null
+      },
+      "arena": null,
+      "hf": {
+        "paramsB": 31.6,
+        "downloads": 148913,
+        "pipelineTag": "text-generation"
+      },
+      "served_by": [
+        "Nvidia"
+      ],
+      "data_use": "may-train",
+      "retention": "unknown",
+      "health": null,
+      "answering_now": false,
+      "zo_score": 25,
+      "zo_rank": 7
     },
     {
       "id": "recursive/flint-v1.1:free",
@@ -251,7 +388,7 @@
       "source": "https://openrouter.ai/recursive/flint-v1.1:free",
       "created": 1796248465,
       "kind": "chat",
-      "rank": 5,
+      "rank": 8,
       "score": 21.1,
       "quality": 23.6,
       "basis": "prior",
@@ -264,7 +401,7 @@
       "arena": null,
       "hf": {
         "paramsB": 39.8,
-        "downloads": 8126,
+        "downloads": 8385,
         "pipelineTag": "text-generation"
       },
       "served_by": [
@@ -275,7 +412,7 @@
       "health": "ok",
       "answering_now": false,
       "zo_score": 21,
-      "zo_rank": 5
+      "zo_rank": 8
     },
     {
       "id": "nvidia/nemotron-3.5-super-vl:free",
@@ -298,23 +435,23 @@
       "source": "https://openrouter.ai/nvidia/nemotron-3.5-super-vl:free",
       "created": 1792076662,
       "kind": "chat",
-      "rank": 6,
-      "score": 20.3,
-      "quality": 18.7,
+      "rank": 9,
+      "score": 19.7,
+      "quality": 18.2,
       "basis": "benchmarks",
       "notes": [
         "benchmarks 1/3 (rest imputed)"
       ],
       "excluded": null,
       "benchmarks": {
-        "intelligence": 14,
+        "intelligence": 13,
         "coding": null,
         "agentic": null
       },
       "arena": null,
       "hf": {
         "paramsB": 124.5,
-        "downloads": 92672,
+        "downloads": 77570,
         "pipelineTag": "image-text-to-text"
       },
       "served_by": [
@@ -325,55 +462,7 @@
       "health": null,
       "answering_now": false,
       "zo_score": 20,
-      "zo_rank": 6
-    },
-    {
-      "id": "nvidia/nemotron-3-ultra-550b-a55b:free",
-      "name": "NVIDIA: Nemotron 3 Ultra (free)",
-      "provider": "Nvidia",
-      "context_window": 1000000,
-      "max_output": 65536,
-      "modalities": [
-        "text"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "supports_tools": true,
-      "supports_structured_outputs": false,
-      "rate_limit": "20 RPM · 50 RPD",
-      "expires": null,
-      "source": "https://openrouter.ai/nvidia/nemotron-3-ultra-550b-a55b:free",
-      "created": 1780551208,
-      "kind": "chat",
-      "rank": 7,
-      "score": 16.9,
-      "quality": 16.1,
-      "basis": "benchmarks",
-      "notes": [
-        "benchmarks 1/3 (rest imputed)"
-      ],
-      "excluded": null,
-      "benchmarks": {
-        "intelligence": 12,
-        "coding": null,
-        "agentic": null
-      },
-      "arena": null,
-      "hf": {
-        "paramsB": 560.5,
-        "downloads": 319549,
-        "pipelineTag": "text-generation"
-      },
-      "served_by": [
-        "Nvidia"
-      ],
-      "data_use": "may-train",
-      "retention": "unknown",
-      "health": null,
-      "answering_now": false,
-      "zo_score": 17,
-      "zo_rank": 7
+      "zo_rank": 9
     },
     {
       "id": "scaledown/toolcall-fast:free",
@@ -394,7 +483,7 @@
       "source": "https://openrouter.ai/scaledown/toolcall-fast:free",
       "created": 1797356898,
       "kind": "chat",
-      "rank": 8,
+      "rank": 10,
       "score": 12.6,
       "quality": 12,
       "basis": "prior",
@@ -413,7 +502,7 @@
       "health": null,
       "answering_now": false,
       "zo_score": 13,
-      "zo_rank": 8
+      "zo_rank": 10
     },
     {
       "id": "scaledown/toolcall:free",
@@ -434,7 +523,7 @@
       "source": "https://openrouter.ai/scaledown/toolcall:free",
       "created": 1796133865,
       "kind": "chat",
-      "rank": 9,
+      "rank": 11,
       "score": 12.6,
       "quality": 12,
       "basis": "prior",
@@ -453,7 +542,7 @@
       "health": "sick",
       "answering_now": false,
       "zo_score": 13,
-      "zo_rank": 9
+      "zo_rank": 11
     },
     {
       "id": "~z-ai/glm-latest:free",
@@ -474,7 +563,7 @@
       "source": "https://openrouter.ai/~z-ai/glm-latest:free",
       "created": 1787151053,
       "kind": "chat",
-      "rank": 10,
+      "rank": 12,
       "score": 11,
       "quality": 12,
       "basis": "prior",
@@ -492,7 +581,7 @@
       "health": null,
       "answering_now": false,
       "zo_score": 11,
-      "zo_rank": 10
+      "zo_rank": 12
     },
     {
       "id": "~recursive/flint-latest:free",
@@ -513,7 +602,7 @@
       "source": "https://openrouter.ai/~recursive/flint-latest:free",
       "created": 1796252847,
       "kind": "chat",
-      "rank": 11,
+      "rank": 13,
       "score": 10.7,
       "quality": 12,
       "basis": "prior",
@@ -531,55 +620,7 @@
       "health": "ok",
       "answering_now": false,
       "zo_score": 11,
-      "zo_rank": 11
-    },
-    {
-      "id": "nvidia/nemotron-3.5-lightning:free",
-      "name": "NVIDIA: Nemotron 3.5 Lightning (free)",
-      "provider": "Nvidia",
-      "context_window": 1000000,
-      "max_output": 65536,
-      "modalities": [
-        "text"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "supports_tools": true,
-      "supports_structured_outputs": false,
-      "rate_limit": "20 RPM · 50 RPD",
-      "expires": null,
-      "source": "https://openrouter.ai/nvidia/nemotron-3.5-lightning:free",
-      "created": 1786452751,
-      "kind": "chat",
-      "rank": 12,
-      "score": 8.4,
-      "quality": 8,
-      "basis": "benchmarks",
-      "notes": [
-        "benchmarks 1/3 (rest imputed)"
-      ],
-      "excluded": null,
-      "benchmarks": {
-        "intelligence": 6,
-        "coding": null,
-        "agentic": null
-      },
-      "arena": null,
-      "hf": {
-        "paramsB": 31.6,
-        "downloads": 148913,
-        "pipelineTag": "text-generation"
-      },
-      "served_by": [
-        "Nvidia"
-      ],
-      "data_use": "may-train",
-      "retention": "unknown",
-      "health": null,
-      "answering_now": false,
-      "zo_score": 8,
-      "zo_rank": 12
+      "zo_rank": 13
     },
     {
       "id": "liquid/lfm-3-1.7b:free",
@@ -600,24 +641,24 @@
       "source": "https://openrouter.ai/liquid/lfm-3-1.7b:free",
       "created": 1794009477,
       "kind": "chat",
-      "rank": 13,
-      "score": 7.4,
-      "quality": 8,
-      "basis": "benchmarks",
+      "rank": 14,
+      "score": 8,
+      "quality": 8.7,
+      "basis": "prior",
       "notes": [
-        "benchmarks 1/3 (rest imputed)",
+        "unmeasured: prior from size and adoption",
         "always reasons (slow first token)"
       ],
       "excluded": null,
       "benchmarks": {
-        "intelligence": 6,
+        "intelligence": null,
         "coding": null,
         "agentic": null
       },
       "arena": null,
       "hf": {
         "paramsB": 1.7,
-        "downloads": 155874,
+        "downloads": 152032,
         "pipelineTag": "text-generation"
       },
       "served_by": [
@@ -627,8 +668,8 @@
       "retention": "unknown",
       "health": null,
       "answering_now": false,
-      "zo_score": 7,
-      "zo_rank": 13
+      "zo_score": 8,
+      "zo_rank": 14
     },
     {
       "id": "google/lyria-4",

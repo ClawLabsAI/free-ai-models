@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T09:54:26.534Z",
+  "updated_at": "2026-12-20T09:58:04.260Z",
   "total_free_models": 18,
   "scoring": {
     "code": "scoring/score.js",
@@ -61,7 +61,7 @@
       },
       "hf": {
         "paramsB": 31.3,
-        "downloads": 5013511,
+        "downloads": 4883611,
         "pipelineTag": "image-text-to-text"
       },
       "served_by": [
@@ -115,7 +115,7 @@
       },
       "hf": {
         "paramsB": 25.8,
-        "downloads": 3041453,
+        "downloads": 2902039,
         "pipelineTag": "image-text-to-text"
       },
       "served_by": [
@@ -148,8 +148,8 @@
       "created": 1780551208,
       "kind": "chat",
       "rank": 3,
-      "score": 43.6,
-      "quality": 41.5,
+      "score": 43.5,
+      "quality": 41.4,
       "basis": "prior",
       "notes": [
         "unmeasured: prior from size and adoption"
@@ -163,7 +163,7 @@
       "arena": null,
       "hf": {
         "paramsB": 560.5,
-        "downloads": 319549,
+        "downloads": 288913,
         "pipelineTag": "text-generation"
       },
       "served_by": [
@@ -212,7 +212,7 @@
       "arena": null,
       "hf": {
         "paramsB": 753.3,
-        "downloads": 647679,
+        "downloads": 658289,
         "pipelineTag": "text-generation"
       },
       "served_by": [
@@ -257,7 +257,7 @@
       "arena": null,
       "hf": {
         "paramsB": 284.3,
-        "downloads": 2,
+        "downloads": 63,
         "pipelineTag": "text-generation"
       },
       "served_by": [
@@ -308,7 +308,7 @@
       "arena": null,
       "hf": {
         "paramsB": 33,
-        "downloads": 103548,
+        "downloads": 99031,
         "pipelineTag": "any-to-any"
       },
       "served_by": [
@@ -356,7 +356,7 @@
       "arena": null,
       "hf": {
         "paramsB": 31.6,
-        "downloads": 148913,
+        "downloads": 146276,
         "pipelineTag": "text-generation"
       },
       "served_by": [
@@ -401,7 +401,7 @@
       "arena": null,
       "hf": {
         "paramsB": 39.8,
-        "downloads": 8385,
+        "downloads": 8624,
         "pipelineTag": "text-generation"
       },
       "served_by": [
@@ -451,7 +451,7 @@
       "arena": null,
       "hf": {
         "paramsB": 124.5,
-        "downloads": 77570,
+        "downloads": 77133,
         "pipelineTag": "image-text-to-text"
       },
       "served_by": [
@@ -658,7 +658,7 @@
       "arena": null,
       "hf": {
         "paramsB": 1.7,
-        "downloads": 152032,
+        "downloads": 146483,
         "pipelineTag": "text-generation"
       },
       "served_by": [

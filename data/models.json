@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T11:08:26.540Z",
+  "updated_at": "2026-12-23T11:15:15.784Z",
   "total_free_models": 18,
   "scoring": {
     "code": "scoring/score.js",
@@ -61,7 +61,7 @@
       },
       "hf": {
         "paramsB": 31.3,
-        "downloads": 4747475,
+        "downloads": 4666919,
         "pipelineTag": "image-text-to-text"
       },
       "served_by": [
@@ -115,7 +115,7 @@
       },
       "hf": {
         "paramsB": 25.8,
-        "downloads": 2814776,
+        "downloads": 2780246,
         "pipelineTag": "image-text-to-text"
       },
       "served_by": [
@@ -163,7 +163,7 @@
       "arena": null,
       "hf": {
         "paramsB": 560.5,
-        "downloads": 275759,
+        "downloads": 271816,
         "pipelineTag": "text-generation"
       },
       "served_by": [
@@ -191,7 +191,7 @@
       "supports_tools": true,
       "supports_structured_outputs": true,
       "rate_limit": "20 RPM · 50 RPD",
-      "expires": null,
+      "expires": "2027-01-07",
       "source": "https://openrouter.ai/z-ai/glm-5.3:free",
       "created": 1787086655,
       "kind": "chat",
@@ -201,7 +201,8 @@
       "basis": "prior",
       "notes": [
         "unmeasured: prior from size and adoption",
-        "always reasons (slow first token)"
+        "always reasons (slow first token)",
+        "expires in 15d"
       ],
       "excluded": null,
       "benchmarks": {
@@ -212,7 +213,7 @@
       "arena": null,
       "hf": {
         "paramsB": 753.3,
-        "downloads": 668774,
+        "downloads": 670071,
         "pipelineTag": "text-generation"
       },
       "served_by": [
@@ -245,8 +246,8 @@
       "created": 1797646072,
       "kind": "chat",
       "rank": 5,
-      "score": 31.5,
-      "quality": 34.3,
+      "score": 31.7,
+      "quality": 34.5,
       "basis": "prior",
       "notes": [
         "unmeasured: prior from size and adoption",
@@ -257,7 +258,7 @@
       "arena": null,
       "hf": {
         "paramsB": 284.3,
-        "downloads": 1099,
+        "downloads": 1636,
         "pipelineTag": "text-generation"
       },
       "served_by": [
@@ -269,6 +270,54 @@
       "answering_now": false,
       "zo_score": 32,
       "zo_rank": 5
+    },
+    {
+      "id": "nvidia/nemotron-3.5-lightning:free",
+      "name": "NVIDIA: Nemotron 3.5 Lightning (free)",
+      "provider": "Nvidia",
+      "context_window": 1000000,
+      "max_output": 65536,
+      "modalities": [
+        "text"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "supports_tools": true,
+      "supports_structured_outputs": false,
+      "rate_limit": "20 RPM · 50 RPD",
+      "expires": null,
+      "source": "https://openrouter.ai/nvidia/nemotron-3.5-lightning:free",
+      "created": 1786452751,
+      "kind": "chat",
+      "rank": 6,
+      "score": 25,
+      "quality": 23.8,
+      "basis": "prior",
+      "notes": [
+        "unmeasured: prior from size and adoption"
+      ],
+      "excluded": null,
+      "benchmarks": {
+        "intelligence": null,
+        "coding": null,
+        "agentic": null
+      },
+      "arena": null,
+      "hf": {
+        "paramsB": 31.6,
+        "downloads": 137828,
+        "pipelineTag": "text-generation"
+      },
+      "served_by": [
+        "Nvidia"
+      ],
+      "data_use": "may-train",
+      "retention": "unknown",
+      "health": null,
+      "answering_now": false,
+      "zo_score": 25,
+      "zo_rank": 6
     },
     {
       "id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
@@ -292,54 +341,6 @@
       "source": "https://openrouter.ai/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
       "created": 1777393095,
       "kind": "chat",
-      "rank": 6,
-      "score": 25.1,
-      "quality": 23.9,
-      "basis": "prior",
-      "notes": [
-        "unmeasured: prior from size and adoption"
-      ],
-      "excluded": null,
-      "benchmarks": {
-        "intelligence": null,
-        "coding": null,
-        "agentic": null
-      },
-      "arena": null,
-      "hf": {
-        "paramsB": 33,
-        "downloads": 98231,
-        "pipelineTag": "any-to-any"
-      },
-      "served_by": [
-        "Nvidia"
-      ],
-      "data_use": "may-train",
-      "retention": "unknown",
-      "health": null,
-      "answering_now": false,
-      "zo_score": 25,
-      "zo_rank": 6
-    },
-    {
-      "id": "nvidia/nemotron-3.5-lightning:free",
-      "name": "NVIDIA: Nemotron 3.5 Lightning (free)",
-      "provider": "Nvidia",
-      "context_window": 1000000,
-      "max_output": 65536,
-      "modalities": [
-        "text"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "supports_tools": true,
-      "supports_structured_outputs": false,
-      "rate_limit": "20 RPM · 50 RPD",
-      "expires": null,
-      "source": "https://openrouter.ai/nvidia/nemotron-3.5-lightning:free",
-      "created": 1786452751,
-      "kind": "chat",
       "rank": 7,
       "score": 25,
       "quality": 23.8,
@@ -355,9 +356,9 @@
       },
       "arena": null,
       "hf": {
-        "paramsB": 31.6,
-        "downloads": 141222,
-        "pipelineTag": "text-generation"
+        "paramsB": 33,
+        "downloads": 96542,
+        "pipelineTag": "any-to-any"
       },
       "served_by": [
         "Nvidia"
@@ -401,7 +402,7 @@
       "arena": null,
       "hf": {
         "paramsB": 39.8,
-        "downloads": 9115,
+        "downloads": 9437,
         "pipelineTag": "text-generation"
       },
       "served_by": [
@@ -409,8 +410,8 @@
       ],
       "data_use": "no-training",
       "retention": "unknown",
-      "health": "sick",
-      "answering_now": false,
+      "health": "ok",
+      "answering_now": true,
       "zo_score": 21,
       "zo_rank": 8
     },
@@ -465,26 +466,27 @@
       "zo_rank": 9
     },
     {
-      "id": "scaledown/toolcall-fast:free",
-      "name": "ScaleDown: Toolcall Fast (free)",
-      "provider": "Scaledown",
-      "context_window": 100000,
-      "max_output": 90000,
+      "id": "particle-ai/particle-1:free",
+      "name": "Particle AI: Particle-1 (free)",
+      "provider": "Particle ai",
+      "context_window": 1048576,
+      "max_output": 943718,
       "modalities": [
-        "text"
+        "text",
+        "image"
       ],
       "output_modalities": [
         "text"
       ],
       "supports_tools": true,
-      "supports_structured_outputs": false,
+      "supports_structured_outputs": true,
       "rate_limit": "20 RPM · 50 RPD",
       "expires": null,
-      "source": "https://openrouter.ai/scaledown/toolcall-fast:free",
-      "created": 1797356898,
+      "source": "https://openrouter.ai/particle-ai/particle-1:free",
+      "created": 1793207893,
       "kind": "chat",
       "rank": 10,
-      "score": 12.6,
+      "score": 13,
       "quality": 12,
       "basis": "prior",
       "notes": [
@@ -495,7 +497,7 @@
       "arena": null,
       "hf": null,
       "served_by": [
-        "ScaleDown"
+        "Particle AI"
       ],
       "data_use": null,
       "retention": null,
@@ -559,7 +561,7 @@
       "supports_tools": true,
       "supports_structured_outputs": true,
       "rate_limit": "20 RPM · 50 RPD",
-      "expires": null,
+      "expires": "2027-01-07",
       "source": "https://openrouter.ai/~z-ai/glm-latest:free",
       "created": 1787151053,
       "kind": "chat",
@@ -569,7 +571,8 @@
       "basis": "prior",
       "notes": [
         "unmeasured: prior from size and adoption",
-        "always reasons (slow first token)"
+        "always reasons (slow first token)",
+        "expires in 15d"
       ],
       "excluded": null,
       "benchmarks": null,
@@ -617,7 +620,7 @@
       "served_by": null,
       "data_use": null,
       "retention": null,
-      "health": "sick",
+      "health": "ok",
       "answering_now": false,
       "zo_score": 11,
       "zo_rank": 13
@@ -658,7 +661,7 @@
       "arena": null,
       "hf": {
         "paramsB": 1.7,
-        "downloads": 137591,
+        "downloads": 134285,
         "pipelineTag": "text-generation"
       },
       "served_by": [
@@ -804,7 +807,7 @@
     },
     {
       "id": "pollinations/openai-fast",
-      "name": "GPT-6 Luna, no reasoning (Azure)",
+      "name": "Nemotron 3.5 Lightning, no reasoning (Azure)",
       "provider": "Pollinations AI",
       "context_window": null,
       "max_output": null,

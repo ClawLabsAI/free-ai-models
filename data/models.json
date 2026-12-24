@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T11:15:15.784Z",
+  "updated_at": "2026-12-24T11:14:16.541Z",
   "total_free_models": 18,
   "scoring": {
     "code": "scoring/score.js",
@@ -57,11 +57,11 @@
         "coding": 1459,
         "instruction_following": 1434,
         "spanish": 1444,
-        "votes": 6098
+        "votes": 6097
       },
       "hf": {
         "paramsB": 31.3,
-        "downloads": 4666919,
+        "downloads": 4571829,
         "pipelineTag": "image-text-to-text"
       },
       "served_by": [
@@ -69,7 +69,7 @@
       ],
       "data_use": "no-training",
       "retention": 55,
-      "health": "ok",
+      "health": "sick",
       "answering_now": false,
       "zo_score": 80,
       "zo_rank": 1
@@ -96,8 +96,8 @@
       "created": 1775227989,
       "kind": "chat",
       "rank": 2,
-      "score": 76.3,
-      "quality": 72.7,
+      "score": 76.5,
+      "quality": 72.9,
       "basis": "arena",
       "notes": [],
       "excluded": null,
@@ -108,14 +108,14 @@
       },
       "arena": {
         "overall": 1435,
-        "coding": 1447,
-        "instruction_following": 1421,
+        "coding": 1448,
+        "instruction_following": 1422,
         "spanish": 1420,
         "votes": 6043
       },
       "hf": {
         "paramsB": 25.8,
-        "downloads": 2780246,
+        "downloads": 2740708,
         "pipelineTag": "image-text-to-text"
       },
       "served_by": [
@@ -125,7 +125,7 @@
       "retention": 55,
       "health": "ok",
       "answering_now": false,
-      "zo_score": 76,
+      "zo_score": 77,
       "zo_rank": 2
     },
     {
@@ -148,7 +148,7 @@
       "created": 1780551208,
       "kind": "chat",
       "rank": 3,
-      "score": 43.5,
+      "score": 43.4,
       "quality": 41.4,
       "basis": "prior",
       "notes": [
@@ -163,7 +163,7 @@
       "arena": null,
       "hf": {
         "paramsB": 560.5,
-        "downloads": 271816,
+        "downloads": 258927,
         "pipelineTag": "text-generation"
       },
       "served_by": [
@@ -173,7 +173,7 @@
       "retention": "unknown",
       "health": null,
       "answering_now": false,
-      "zo_score": 44,
+      "zo_score": 43,
       "zo_rank": 3
     },
     {
@@ -191,7 +191,7 @@
       "supports_tools": true,
       "supports_structured_outputs": true,
       "rate_limit": "20 RPM · 50 RPD",
-      "expires": "2027-01-07",
+      "expires": null,
       "source": "https://openrouter.ai/z-ai/glm-5.3:free",
       "created": 1787086655,
       "kind": "chat",
@@ -201,8 +201,7 @@
       "basis": "prior",
       "notes": [
         "unmeasured: prior from size and adoption",
-        "always reasons (slow first token)",
-        "expires in 15d"
+        "always reasons (slow first token)"
       ],
       "excluded": null,
       "benchmarks": {
@@ -213,7 +212,7 @@
       "arena": null,
       "hf": {
         "paramsB": 753.3,
-        "downloads": 670071,
+        "downloads": 673264,
         "pipelineTag": "text-generation"
       },
       "served_by": [
@@ -246,8 +245,8 @@
       "created": 1797646072,
       "kind": "chat",
       "rank": 5,
-      "score": 31.7,
-      "quality": 34.5,
+      "score": 31.9,
+      "quality": 34.7,
       "basis": "prior",
       "notes": [
         "unmeasured: prior from size and adoption",
@@ -258,7 +257,7 @@
       "arena": null,
       "hf": {
         "paramsB": 284.3,
-        "downloads": 1636,
+        "downloads": 2282,
         "pipelineTag": "text-generation"
       },
       "served_by": [
@@ -306,7 +305,7 @@
       "arena": null,
       "hf": {
         "paramsB": 31.6,
-        "downloads": 137828,
+        "downloads": 138206,
         "pipelineTag": "text-generation"
       },
       "served_by": [
@@ -357,7 +356,7 @@
       "arena": null,
       "hf": {
         "paramsB": 33,
-        "downloads": 96542,
+        "downloads": 93009,
         "pipelineTag": "any-to-any"
       },
       "served_by": [
@@ -390,7 +389,7 @@
       "created": 1796248465,
       "kind": "chat",
       "rank": 8,
-      "score": 21.1,
+      "score": 21.2,
       "quality": 23.7,
       "basis": "prior",
       "notes": [
@@ -402,7 +401,7 @@
       "arena": null,
       "hf": {
         "paramsB": 39.8,
-        "downloads": 9437,
+        "downloads": 9818,
         "pipelineTag": "text-generation"
       },
       "served_by": [
@@ -452,7 +451,7 @@
       "arena": null,
       "hf": {
         "paramsB": 124.5,
-        "downloads": 77365,
+        "downloads": 75765,
         "pipelineTag": "image-text-to-text"
       },
       "served_by": [
@@ -501,7 +500,7 @@
       ],
       "data_use": null,
       "retention": null,
-      "health": null,
+      "health": "sick",
       "answering_now": false,
       "zo_score": 13,
       "zo_rank": 10
@@ -561,7 +560,7 @@
       "supports_tools": true,
       "supports_structured_outputs": true,
       "rate_limit": "20 RPM · 50 RPD",
-      "expires": "2027-01-07",
+      "expires": null,
       "source": "https://openrouter.ai/~z-ai/glm-latest:free",
       "created": 1787151053,
       "kind": "chat",
@@ -571,8 +570,7 @@
       "basis": "prior",
       "notes": [
         "unmeasured: prior from size and adoption",
-        "always reasons (slow first token)",
-        "expires in 15d"
+        "always reasons (slow first token)"
       ],
       "excluded": null,
       "benchmarks": null,
@@ -661,7 +659,7 @@
       "arena": null,
       "hf": {
         "paramsB": 1.7,
-        "downloads": 134285,
+        "downloads": 147877,
         "pipelineTag": "text-generation"
       },
       "served_by": [

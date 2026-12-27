@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T10:51:19.279Z",
+  "updated_at": "2026-12-27T10:59:24.749Z",
   "total_free_models": 18,
   "scoring": {
     "code": "scoring/score.js",
@@ -61,7 +61,7 @@
       },
       "hf": {
         "paramsB": 31.3,
-        "downloads": 4388395,
+        "downloads": 4269265,
         "pipelineTag": "image-text-to-text"
       },
       "served_by": [
@@ -115,7 +115,7 @@
       },
       "hf": {
         "paramsB": 25.8,
-        "downloads": 2683372,
+        "downloads": 2661333,
         "pipelineTag": "image-text-to-text"
       },
       "served_by": [
@@ -124,7 +124,7 @@
       "data_use": "no-training",
       "retention": 55,
       "health": "ok",
-      "answering_now": true,
+      "answering_now": false,
       "zo_score": 77,
       "zo_rank": 2
     },
@@ -212,7 +212,7 @@
       "arena": null,
       "hf": {
         "paramsB": 753.3,
-        "downloads": 677020,
+        "downloads": 681150,
         "pipelineTag": "text-generation"
       },
       "served_by": [
@@ -245,7 +245,7 @@
       "created": 1797646072,
       "kind": "chat",
       "rank": 5,
-      "score": 32.1,
+      "score": 32.2,
       "quality": 35,
       "basis": "prior",
       "notes": [
@@ -257,7 +257,7 @@
       "arena": null,
       "hf": {
         "paramsB": 284.3,
-        "downloads": 3587,
+        "downloads": 4118,
         "pipelineTag": "text-generation"
       },
       "served_by": [
@@ -269,54 +269,6 @@
       "answering_now": false,
       "zo_score": 32,
       "zo_rank": 5
-    },
-    {
-      "id": "nvidia/nemotron-3.5-lightning:free",
-      "name": "NVIDIA: Nemotron 3.5 Lightning (free)",
-      "provider": "Nvidia",
-      "context_window": 1000000,
-      "max_output": 65536,
-      "modalities": [
-        "text"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "supports_tools": true,
-      "supports_structured_outputs": false,
-      "rate_limit": "20 RPM · 50 RPD",
-      "expires": null,
-      "source": "https://openrouter.ai/nvidia/nemotron-3.5-lightning:free",
-      "created": 1786452751,
-      "kind": "chat",
-      "rank": 6,
-      "score": 25,
-      "quality": 23.8,
-      "basis": "prior",
-      "notes": [
-        "unmeasured: prior from size and adoption"
-      ],
-      "excluded": null,
-      "benchmarks": {
-        "intelligence": null,
-        "coding": null,
-        "agentic": null
-      },
-      "arena": null,
-      "hf": {
-        "paramsB": 31.6,
-        "downloads": 134915,
-        "pipelineTag": "text-generation"
-      },
-      "served_by": [
-        "Nvidia"
-      ],
-      "data_use": "may-train",
-      "retention": "unknown",
-      "health": null,
-      "answering_now": false,
-      "zo_score": 25,
-      "zo_rank": 6
     },
     {
       "id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
@@ -340,7 +292,7 @@
       "source": "https://openrouter.ai/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
       "created": 1777393095,
       "kind": "chat",
-      "rank": 7,
+      "rank": 6,
       "score": 25,
       "quality": 23.8,
       "basis": "prior",
@@ -358,6 +310,54 @@
         "paramsB": 33,
         "downloads": 86347,
         "pipelineTag": "any-to-any"
+      },
+      "served_by": [
+        "Nvidia"
+      ],
+      "data_use": "may-train",
+      "retention": "unknown",
+      "health": null,
+      "answering_now": false,
+      "zo_score": 25,
+      "zo_rank": 6
+    },
+    {
+      "id": "nvidia/nemotron-3.5-lightning:free",
+      "name": "NVIDIA: Nemotron 3.5 Lightning (free)",
+      "provider": "Nvidia",
+      "context_window": 1000000,
+      "max_output": 65536,
+      "modalities": [
+        "text"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "supports_tools": true,
+      "supports_structured_outputs": false,
+      "rate_limit": "20 RPM · 50 RPD",
+      "expires": null,
+      "source": "https://openrouter.ai/nvidia/nemotron-3.5-lightning:free",
+      "created": 1786452751,
+      "kind": "chat",
+      "rank": 7,
+      "score": 24.9,
+      "quality": 23.7,
+      "basis": "prior",
+      "notes": [
+        "unmeasured: prior from size and adoption"
+      ],
+      "excluded": null,
+      "benchmarks": {
+        "intelligence": null,
+        "coding": null,
+        "agentic": null
+      },
+      "arena": null,
+      "hf": {
+        "paramsB": 31.6,
+        "downloads": 128732,
+        "pipelineTag": "text-generation"
       },
       "served_by": [
         "Nvidia"
@@ -401,7 +401,7 @@
       "arena": null,
       "hf": {
         "paramsB": 39.8,
-        "downloads": 10568,
+        "downloads": 10924,
         "pipelineTag": "text-generation"
       },
       "served_by": [
@@ -451,7 +451,7 @@
       "arena": null,
       "hf": {
         "paramsB": 124.5,
-        "downloads": 73750,
+        "downloads": 72741,
         "pipelineTag": "image-text-to-text"
       },
       "served_by": [
@@ -500,7 +500,7 @@
       ],
       "data_use": null,
       "retention": null,
-      "health": "sick",
+      "health": null,
       "answering_now": false,
       "zo_score": 13,
       "zo_rank": 10
@@ -659,7 +659,7 @@
       "arena": null,
       "hf": {
         "paramsB": 1.7,
-        "downloads": 190830,
+        "downloads": 197632,
         "pipelineTag": "text-generation"
       },
       "served_by": [

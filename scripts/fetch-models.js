@@ -145,7 +145,7 @@ async function main() {
       supportsStructuredOutputs: (m.supported_parameters ?? []).includes("structured_outputs"),
       reasoningMandatory: !!m.reasoning?.mandatory,
       expirationDate: m.expiration_date ?? null,
-      benchmarks: aa ? { intelligence: aa.intelligence_index ?? null, coding: aa.coding_index ?? null, agentic: aa.agentic_index ?? null } : null,
+      benchmarks: aa ? { intelligence: aa.intelligence_index ?? null, coding: aa.coding_agent_index ?? aa.coding_index ?? null, agentic: aa.agentic_index ?? null } : null,
       arena: arenaRows ? arenaFromRows(m.id, arenaRows) : null,
       hf: m.hugging_face_id ? hfCards.get(m.hugging_face_id) ?? null : null,
     };

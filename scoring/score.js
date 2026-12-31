@@ -75,8 +75,10 @@ export const SINGLE_SOURCE_DISCOUNT = 0.92;
  * Ratios: median of (normalised index / normalised coding index) over the free
  * models that reported all three on 2026-09-21 — intelligence ≈ 0.70 of coding,
  * agentic ≈ 0.40 (agentic scores are low across the board).
+ * 2026-12-31: Artificial Analysis replaced its coding index with a coding-agent
+ * index; over the 28 models with both, intelligence ≈ 0.85 of it.
  */
-export const IMPUTE_FROM_CODING = { intelligence: 0.7, agentic: 0.4 };
+export const IMPUTE_FROM_CODING = { intelligence: 0.85, agentic: 0.4 };
 export const IMPUTE_DISCOUNT = 0.9;
 
 /** Production inputs, when a caller has them: failures are a tie-breaker (they
@@ -120,16 +122,25 @@ function benchmarkQuality(b, max, notes) {
   // the mean of what is present.
   const anchor = raw.coding ?? present.reduce((a, c) => a + c, 0) / present.length;
   const fromCoding = raw.coding !== null;
+  // An index nobody in the catalogue reports any more is not "missing" for this
+  // model: its weight goes to the ones that exist. (Artificial Analysis stopped
+  // publishing an agentic index in late 2026; its maximum is then the floor, 1.)
+  const published = (k) => max[k] > 1;
+  const w = {
+    intelligence: published("intelligence") ? BENCH_WEIGHTS.intelligence : 0,
+    coding: published("coding") ? BENCH_WEIGHTS.coding : 0,
+    agentic: published("agentic") ? BENCH_WEIGHTS.agentic : 0,
+  };
+  const totalWeight = w.intelligence + w.coding + w.agentic || 1;
+  const expected = Object.values(w).filter((v) => v > 0).length;
   const filled = {
     intelligence: raw.intelligence ?? anchor * (fromCoding ? IMPUTE_FROM_CODING.intelligence : 1) * IMPUTE_DISCOUNT,
     coding: raw.coding ?? anchor * IMPUTE_DISCOUNT,
     agentic: raw.agentic ?? anchor * (fromCoding ? IMPUTE_FROM_CODING.agentic : 1) * IMPUTE_DISCOUNT,
   };
-  if (present.length < 3) notes.push(`benchmarks ${present.length}/3 (rest imputed)`);
+  if (present.length < expected) notes.push(`benchmarks ${present.length}/${expected} (rest imputed)`);
   return clamp(
-    filled.intelligence * BENCH_WEIGHTS.intelligence +
-      filled.coding * BENCH_WEIGHTS.coding +
-      filled.agentic * BENCH_WEIGHTS.agentic,
+    (filled.intelligence * w.intelligence + filled.coding * w.coding + filled.agentic * w.agentic) / totalWeight,
     0,
     100,
   );

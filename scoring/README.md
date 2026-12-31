@@ -19,7 +19,7 @@ const results = rank(pool, maxima, "2026-10-10");
 
 | Input | Source | Used for |
 |---|---|---|
-| Intelligence, coding and agentic indices | [Artificial Analysis](https://artificialanalysis.ai), as published in OpenRouter's `/api/v1/models` | Layer 1: what the model can solve |
+| Intelligence and coding-agent indices (and the agentic index, when it is published) | [Artificial Analysis](https://artificialanalysis.ai), as published in OpenRouter's `/api/v1/models` | Layer 1: what the model can solve |
 | Overall, coding and instruction-following ratings | [LM Arena](https://lmarena.ai) leaderboard dataset on Hugging Face | Layer 2: what people prefer |
 | Parameter count, downloads, pipeline tag | Hugging Face model card | The prior for unmeasured models; spotting non-chat models |
 | Context, max output, tools, structured outputs, mandatory reasoning, shutdown date | OpenRouter `/api/v1/models` | Fitness |
@@ -40,7 +40,10 @@ coding assistants, bots and pipelines.
 A missing index is **imputed, not dropped**. Dropping it and renormalising the
 weights rewards a model for reporting less: a model with only a (good) coding
 index would outrank its larger sibling that also reports a poor agentic score.
-Missing values are filled from the coding index — intelligence at 0.70× and
+If *no* model in the catalogue reports an index any more (the agentic one, since
+late 2026), its weight goes to the others.
+
+Missing values are filled from the coding index — intelligence at 0.85× and
 agentic at 0.40×, the median ratios across free models that reported all three
 — and then discounted by 10 %.
 

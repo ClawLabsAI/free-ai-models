@@ -49,7 +49,9 @@ export async function fetchOpenRouterModels() {
   return (await res.json()).data;
 }
 
+// "~lab/model-latest" ids are aliases of a model already in the list.
 export const isFree = (m) =>
+  !m.id.startsWith("~") &&
   !!m.pricing && parseFloat(m.pricing.prompt) === 0 && parseFloat(m.pricing.completion) === 0;
 
 /** Largest value of each Artificial Analysis index across the whole catalogue. */
@@ -57,7 +59,7 @@ export function benchmarkMaxima(allModels) {
   const max = (k) => Math.max(1, ...allModels.map((m) => m.benchmarks?.artificial_analysis?.[k] ?? 0));
   return {
     intelligence: max("intelligence_index"),
-    coding: max("coding_index"),
+    coding: Math.max(max("coding_agent_index"), max("coding_index")),
     agentic: max("agentic_index"),
   };
 }
@@ -71,8 +73,9 @@ export function benchmarkMaxima(allModels) {
  * That table is rendered in the browser from data that has no public API, so
  * this is a copy, read by hand on POLICIES_CHECKED. Only the providers seen
  * behind a free endpoint are listed; anything else is reported as unknown
- * (null), never guessed. On that date the table had 95 providers and four
- * marked "May train": DeepSeek, Liquid, NVIDIA and Thinking Machines.
+ * (null), never guessed. On that date three were marked "May train":
+ * DeepSeek, Liquid and NVIDIA. Thinking Machines, MiniMax and Nex AGI are
+ * "provisional" (policy unknown), so they are not listed here.
  *
  * The table is per provider; a provider's FREE endpoint can differ. Poolside
  * is "Does not train" in the table, yet OpenRouter refuses its :free endpoints
@@ -86,33 +89,34 @@ export function benchmarkMaxima(allModels) {
  * `retention` is how long the provider keeps prompts: "zero", a number of
  * days, or "unknown" when the table says "retained for unknown period".
  */
-export const POLICIES_CHECKED = "2026-10-22";
+export const POLICIES_CHECKED = "2026-12-31";
 export const PROVIDER_POLICIES = {
   "deepseek":          { trains: true,  retention: "unknown" },
   "liquid":            { trains: true,  retention: "unknown" },
   "nvidia":            { trains: true,  retention: "unknown" },
-  "thinking machines": { trains: true,  retention: "unknown" },
   "atlascloud":        { trains: false, retention: "unknown" },
   "cerebras":          { trains: false, retention: "zero" },
   "chutes":            { trains: false, retention: "unknown" },
-  "cohere":            { trains: false, retention: 30 },
+  "cohere":            { trains: false, retention: "zero" },
   "google ai studio":  { trains: false, retention: 55 },
   "google vertex":     { trains: false, retention: "zero" },
   "groq":              { trains: false, retention: "zero" },
-  "meta":              { trains: false, retention: 30 },
-  "minimax":           { trains: false, retention: "unknown" },
-  "mistral":           { trains: false, retention: 30 },
+  "decart":            { trains: false, retention: "zero" },
+  "meta":              { trains: false, retention: "unknown" },
+  "mistral":           { trains: false, retention: "zero" },
   "modelrun":          { trains: false, retention: "zero" },
-  "nex agi":           { trains: false, retention: 30 },
   "novitaai":          { trains: false, retention: "zero" },
   "phala":             { trains: false, retention: "zero" },
   // Free endpoint flagged as training by OpenRouter (see above); the table says otherwise.
   "poolside":          { trains: true,  retention: "unknown" },
-  "recursive":         { trains: false, retention: "unknown" },
-  "z.ai":              { trains: false, retention: "zero" },
+  "particle ai":       { trains: false, retention: "zero" },
+  "prime intellect":   { trains: false, retention: "zero" },
+  "recursive":         { trains: false, retention: 30 },
+  "scaledown":         { trains: false, retention: "zero" },
+  "z.ai":              { trains: false, retention: "unknown" },
 };
 // The endpoints API and the policy table do not always spell a name the same way.
-const POLICY_ALIASES = { novita: "novitaai", "modelrun [by modular]": "modelrun", "nvidia nim": "nvidia" };
+const POLICY_ALIASES = { primeintellect: "prime intellect", novita: "novitaai", "modelrun [by modular]": "modelrun", "nvidia nim": "nvidia" };
 
 /** The policy row for a provider name as the endpoints API spells it, or null. */
 export function providerPolicy(name) {
@@ -192,6 +196,8 @@ export function normaliseName(name) {
     .toLowerCase()
     .replace(/:free$/, "")
     .replace(/^[^/]+\//, "") // org prefix
+    .replace(/\s*\([^)]*\)/g, "") // "GLM-5.3 (Max)", "… (NVFP4)": effort or precision, same model
+    .trim()
     .replace(/\s+/g, "-")
     .replace(/^nvidia-/, "")
     .replace(/-(bf16|fp8|fp4|nvfp4|int8|int4|awq|gptq)$/, "")

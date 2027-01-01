@@ -35,22 +35,22 @@ No hace falta ninguna clave para leerlo. Sin scraping: solo APIs públicas y ofi
 ## Modelos gratis (actualizados a diario)
 
 <!-- TABLE_START -->
-> Última actualización: **Thu, 31 Dec 2026 19:08:52 UTC** · 13 modelos de chat gratuitos · ordenados por la [puntuación abierta](scoring/) de este repo · los límites gratuitos son del proveedor, por cuenta
+> Última actualización: **Fri, 01 Jan 2027 12:18:40 UTC** · 13 modelos de chat gratuitos · ordenados por la [puntuación abierta](scoring/) de este repo · los límites gratuitos son del proveedor, por cuenta
 >
 > **4 de los 10 mejores de hoy** solo los sirven proveedores que pueden entrenar con tus prompts.
 
 | # | Modelo | Puntuación | Medido con | ¿Entrena con tus prompts? | Contexto | Salida máx. | Tools | Entrada | Hoy | Fuente |
 |---|---|---|---|---|---|---|---|---|---|---|
 | 1 | **NVIDIA: Nemotron 3 Ultra** | 80 | Arena | 🔴 puede entrenar | 1M | 66K | ✓ | 💬 text | — | [enlace](https://openrouter.ai/nvidia/nemotron-3-ultra-550b-a55b:free) |
-| 2 | **Google: Gemma 4 31B** | 80 | Arena | ✅ no · guarda 55 días | 262K | 33K | ✓ | 🖼️ vision, video | ⚠️ degradado | [enlace](https://openrouter.ai/google/gemma-4-31b-it:free) |
-| 3 | **Google: Gemma 4 26B A4B** | 76 | Arena | ✅ no · guarda 55 días | 262K | 33K | ✓ | 🖼️ vision, video | ▶ respondiendo | [enlace](https://openrouter.ai/google/gemma-4-26b-a4b-it:free) |
-| 4 | **Z.ai: GLM 5.3** | 69 | benchmarks + Arena | ✅ no · retención cero | 1M | 944K | ✓ | 💬 text | — | [enlace](https://openrouter.ai/z-ai/glm-5.3:free) |
+| 2 | **Google: Gemma 4 31B** | 80 | Arena | ✅ no · guarda 55 días | 262K | 33K | ✓ | 🖼️ vision, video | ✅ activo | [enlace](https://openrouter.ai/google/gemma-4-31b-it:free) |
+| 3 | **Google: Gemma 4 26B A4B** | 76 | Arena | ✅ no · guarda 55 días | 262K | 33K | ✓ | 🖼️ vision, video | ✅ activo | [enlace](https://openrouter.ai/google/gemma-4-26b-a4b-it:free) |
+| 4 | **Z.ai: GLM 5.3** | 69 | benchmarks + Arena | ✅ no · retención cero | 1M | 944K | ✓ | 💬 text | ▶ respondiendo | [enlace](https://openrouter.ai/z-ai/glm-5.3:free) |
 | 5 | **NVIDIA: Nemotron 3.5 Lightning** | 47 | Arena | 🔴 puede entrenar | 1M | 66K | ✓ | 💬 text | — | [enlace](https://openrouter.ai/nvidia/nemotron-3.5-lightning:free) |
 | 6 | **NVIDIA: Nemotron 3.5 Super VL** | 47 | benchmarks + Arena | 🔴 puede entrenar | 1M | 131K | ✓ | 🖼️ vision, video | — | [enlace](https://openrouter.ai/nvidia/nemotron-3.5-super-vl:free) |
-| 7 | **Prime Intellect: INTELLECT-4** | 32 | estimación (tamaño) | ✅ no · retención cero | 1M | 131K | ✓ | 💬 text | — | [enlace](https://openrouter.ai/prime-intellect/intellect-4:free) |
+| 7 | **Prime Intellect: INTELLECT-4** | 32 | estimación (tamaño) | ✅ no · retención cero | 1M | 131K | ✓ | 💬 text | ⚠️ degradado | [enlace](https://openrouter.ai/prime-intellect/intellect-4:free) |
 | 8 | **NVIDIA: Nemotron 3 Nano Omni** | 25 | estimación (tamaño) | 🔴 puede entrenar | 256K | 66K | ✓ | audio, 🖼️ vision, video | — | [enlace](https://openrouter.ai/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free) |
-| 9 | **Recursive: Flint 1.1** | 21 | estimación (tamaño) | ✅ no · guarda 30 días | 262K | 236K | ✓ | 💬 text | ⚠️ degradado | [enlace](https://openrouter.ai/recursive/flint-v1.1:free) |
-| 10 | **Particle AI: Particle-1** | 13 | estimación (tamaño) | ✅ no · retención cero | 1M | 944K | ✓ | 🖼️ vision | — | [enlace](https://openrouter.ai/particle-ai/particle-1:free) |
+| 9 | **Recursive: Flint 1.1** | 21 | estimación (tamaño) | ✅ no · guarda 30 días | 262K | 236K | ✓ | 💬 text | ✅ activo | [enlace](https://openrouter.ai/recursive/flint-v1.1:free) |
+| 10 | **Particle AI: Particle-1** | 13 | estimación (tamaño) | ✅ no · retención cero | 1M | 944K | ✓ | 🖼️ vision | ⚠️ degradado | [enlace](https://openrouter.ai/particle-ai/particle-1:free) |
 | 11 | **ScaleDown: Toolcall** | 13 | estimación (tamaño) | ✅ no · retención cero | 1M | 900K | ✓ | 💬 text | ⚠️ degradado | [enlace](https://openrouter.ai/scaledown/toolcall:free) |
 | 12 | **LiquidAI: LFM3-1.7B** | 8 | estimación (tamaño) | 🔴 puede entrenar | 262K | 8K | ✓ | 💬 text | — | [enlace](https://openrouter.ai/liquid/lfm-3-1.7b:free) |
 | 13 | **Nemotron 3.5 Lightning, no reasoning (Azure)** | — | — | — | — | — | — | 💬 text | — | [enlace](https://pollinations.ai) |

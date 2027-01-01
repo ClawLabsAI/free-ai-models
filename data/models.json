@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T19:08:52.189Z",
+  "updated_at": "2027-01-01T12:18:40.824Z",
   "total_free_models": 16,
   "scoring": {
     "code": "scoring/score.js",
@@ -59,7 +59,7 @@
       },
       "hf": {
         "paramsB": 560.5,
-        "downloads": 152753,
+        "downloads": 151657,
         "pipelineTag": "text-generation"
       },
       "served_by": [
@@ -113,7 +113,7 @@
       },
       "hf": {
         "paramsB": 31.3,
-        "downloads": 3851347,
+        "downloads": 3720598,
         "pipelineTag": "image-text-to-text"
       },
       "served_by": [
@@ -121,7 +121,7 @@
       ],
       "data_use": "no-training",
       "retention": 55,
-      "health": "sick",
+      "health": "ok",
       "answering_now": false,
       "zo_score": 80,
       "zo_rank": 2
@@ -167,7 +167,7 @@
       },
       "hf": {
         "paramsB": 25.8,
-        "downloads": 2553060,
+        "downloads": 2500486,
         "pipelineTag": "image-text-to-text"
       },
       "served_by": [
@@ -176,7 +176,7 @@
       "data_use": "no-training",
       "retention": 55,
       "health": "ok",
-      "answering_now": true,
+      "answering_now": false,
       "zo_score": 76,
       "zo_rank": 3
     },
@@ -222,7 +222,7 @@
       },
       "hf": {
         "paramsB": 753.3,
-        "downloads": 700901,
+        "downloads": 693334,
         "pipelineTag": "text-generation"
       },
       "served_by": [
@@ -230,8 +230,8 @@
       ],
       "data_use": "no-training",
       "retention": "zero",
-      "health": null,
-      "answering_now": false,
+      "health": "ok",
+      "answering_now": true,
       "zo_score": 69,
       "zo_rank": 4
     },
@@ -274,7 +274,7 @@
       },
       "hf": {
         "paramsB": 31.6,
-        "downloads": 106520,
+        "downloads": 94366,
         "pipelineTag": "text-generation"
       },
       "served_by": [
@@ -363,7 +363,7 @@
       "kind": "chat",
       "rank": 7,
       "score": 32.4,
-      "quality": 35.2,
+      "quality": 35.3,
       "basis": "prior",
       "notes": [
         "unmeasured: prior from size and adoption",
@@ -374,7 +374,7 @@
       "arena": null,
       "hf": {
         "paramsB": 284.3,
-        "downloads": 5913,
+        "downloads": 6305,
         "pipelineTag": "text-generation"
       },
       "served_by": [
@@ -382,7 +382,7 @@
       ],
       "data_use": "no-training",
       "retention": "zero",
-      "health": null,
+      "health": "sick",
       "answering_now": false,
       "zo_score": 32,
       "zo_rank": 7
@@ -410,7 +410,7 @@
       "created": 1777393095,
       "kind": "chat",
       "rank": 8,
-      "score": 24.8,
+      "score": 24.7,
       "quality": 23.6,
       "basis": "prior",
       "notes": [
@@ -425,7 +425,7 @@
       "arena": null,
       "hf": {
         "paramsB": 33,
-        "downloads": 63688,
+        "downloads": 57136,
         "pipelineTag": "any-to-any"
       },
       "served_by": [
@@ -459,7 +459,7 @@
       "kind": "chat",
       "rank": 9,
       "score": 21.3,
-      "quality": 23.8,
+      "quality": 23.9,
       "basis": "prior",
       "notes": [
         "unmeasured: prior from size and adoption",
@@ -470,7 +470,7 @@
       "arena": null,
       "hf": {
         "paramsB": 39.8,
-        "downloads": 12506,
+        "downloads": 12919,
         "pipelineTag": "text-generation"
       },
       "served_by": [
@@ -478,7 +478,7 @@
       ],
       "data_use": "no-training",
       "retention": 30,
-      "health": "sick",
+      "health": "ok",
       "answering_now": false,
       "zo_score": 21,
       "zo_rank": 9
@@ -519,7 +519,7 @@
       ],
       "data_use": "no-training",
       "retention": "zero",
-      "health": null,
+      "health": "sick",
       "answering_now": false,
       "zo_score": 13,
       "zo_rank": 10
@@ -600,7 +600,7 @@
       "arena": null,
       "hf": {
         "paramsB": 1.7,
-        "downloads": 218888,
+        "downloads": 218220,
         "pipelineTag": "text-generation"
       },
       "served_by": [
